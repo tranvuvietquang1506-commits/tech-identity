@@ -101,3 +101,4 @@ tech-identity/
 ---
 
 *© 2026 Trần Vũ Việt Quang — MSSV: 2400002814 — Viện Đào tạo Quốc tế NIIE, Đại học Nguyễn Tất Thành.*
+
