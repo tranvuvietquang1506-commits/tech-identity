@@ -9,50 +9,48 @@
 
 ## 📌 1. Giới thiệu tổng quan Dự án
 
-**Tech Identity** là một dự án giao diện Web Front-end cao cấp được thiết kế theo chuẩn High-Fidelity, đáp ứng phong cách **Dark Futuristic Minimalist**, **Glassmorphism** và cấu trúc **Bento Grid** hiện đại. 
+**Tech Identity** là dự án giao diện Web Front-end theo chuẩn thiết kế High-Fidelity, đáp ứng phong cách **Modern Minimalist**, **Glassmorphism** và cấu trúc **Bento Grid** hiện đại.
 
-Dự án đóng vai trò vừa là trang **Portfolio cá nhân** thể hiện năng lực lập trình web và cá tính của sinh viên Công nghệ thông tin, vừa tích hợp một **Cửa hàng thiết bị công nghệ & Gaming Gear (TechGear Store)** hoàn chỉnh với đầy đủ tương tác thực tế và tính năng xem nhanh chi tiết sản phẩm qua **Quick View Modal**.
+Dự án vừa là trang **Portfolio cá nhân** thể hiện năng lực lập trình web của sinh viên Công nghệ thông tin, vừa tích hợp cửa hàng **TechGear Store** với giao diện gọn gàng, hỗ trợ chọn sản phẩm và bật **Modal Đặt hàng nhanh (`⚡ Mua ngay`)** linh hoạt.
 
 ---
 
 ## 🌐 2. Cấu trúc Giao diện & Tính năng Nổi bật
 
 1. **Trang Portfolio Cá nhân (`index.html`)**
-   - Giới thiệu bản thân sinh viên **Trần Vũ Việt Quang** (NIIE - ĐH Nguyễn Tất Thành - MSSV: `2400002814`).
-   - Màn hình chờ Preloader hiệu ứng mờ khởi tạo hệ thống.
-   - **Top Hero Section**: Chân dung thực tế, hiệu ứng gõ chữ Typewriter, 4 thẻ kỹ năng nổi (`HTML5`, `JavaScript`, `CSS3`, `Figma`) bay mượt mà xung quanh avatar.
-   - **Bento Grid**: Trình bày học vấn, 4 thẻ thông số ấn tượng (`🚀 03+`, `⚡ 08+`, `📅 01+`, `💪 100%`) và định hướng phát triển.
-   - **Bảng kỹ năng tương tác**: 3 cột danh mục chuyên sâu với thanh Progress Bar cuộn tự động.
-   - **Học vấn & Lộ trình phát triển**: Cấu trúc Timeline theo từng giai đoạn.
-   - **Dự án nổi bật**: 3 thẻ dự án có hình ảnh Mockup giao diện trình duyệt siêu nét (*Personal Portfolio, TechGear Store, Smart Calculator*).
-   - **Section cầu nối & Form liên hệ**: Tích hợp thông báo Toast tự động khi gửi thông điệp.
+   - **Thông tin sinh viên**: Trần Vũ Việt Quang (NIIE - ĐH Nguyễn Tất Thành - MSSV: `2400002814`).
+   - **Màn hình chờ Preloader**: Khởi tạo mượt mà khi tải trang.
+   - **Top Hero Section**: Chân dung thực tế, hiệu ứng gõ chữ Typewriter, 4 thẻ kỹ năng nổi (`HTML5`, `JavaScript`, `CSS3`, `Figma`) bay xung quanh avatar.
+   - **Giới thiệu & Thống kê Bento**: 4 thẻ thông số ấn tượng (`🚀 03+`, `⚡ 08+`, `📅 01+`, `💪 100%`) và định hướng phát triển.
+   - **Bảng kỹ năng chuyên môn**: Tích hợp các thanh Progress Bar tương tác.
+   - **Học vấn & Lộ trình**: Cấu trúc Timeline theo từng năm học (2024 – 2028).
+   - **Tech Store Spotlight & Form liên hệ**: Cung cấp thông tin kết nối và gửi thông điệp với thông báo Toast tự động.
 
 2. **Trang Cửa hàng TechGear Store (`shop.html`)**
-   - **Top Bar & Navigation Sticky**: Thanh thông báo ưu đãi giao hàng kết hợp Menu điều hướng hít chặt đầu trang mượt mà.
-   - **Khung danh mục 9 cột chuẩn Figma**: Lọc danh mục sản phẩm tức thì.
-   - **Flash Sale**: Đếm ngược thời gian thực (Countdown Timer) với 4 sản phẩm sale cùng hình ảnh thực tế sắc nét.
-   - **Bộ 8 sản phẩm nổi bật (2 Hàng × 4 Thẻ)**: Trình bày đầy đủ sản phẩm hot (*Keychron K8 Pro, Logitech G Pro X, HyperX Cloud III, ASUS TUF 27", SSD Samsung 990 Pro, RAM Corsair Vengeance, Laptop ROG Zephyrus, Card RTX 4070*).
-   - **Quick View Product Modal (Modal Chi tiết Nhanh)**: Khi người dùng bấm nút **"Chi tiết"** ở bất kỳ sản phẩm nào, một cửa sổ kính tối Glassmorphic bật lên ngay lập tức hiển thị đầy đủ ảnh thật, giá khuyến mãi, số sao đánh giá, mô tả thông số kỹ thuật, bộ tăng giảm số lượng `[-] 1 [+]` và nút **"Thêm vào giỏ hàng"** có thông báo Toast sinh động.
-   - **Spotlight Banner & Reviews**: Giới thiệu siêu phẩm chủ đạo và các đánh giá thực tế từ khách hàng.
+   - **Header & Navigation Sticky**: Menu hít chặt đầu trang, đồng bộ hoàn toàn link chuyển trang với trang Portfolio (`Giới thiệu`, `Kỹ năng`, `Học vấn`, `Tech Store`, `Liên hệ`).
+   - **Hero Shop Banner**: Thẻ Banner Typographic Gradient tối giản, nổi bật tiêu đề cửa hàng.
+   - **Bộ danh mục sản phẩm**: Lọc sản phẩm theo danh mục (`Laptop`, `Bàn phím`, `Chuột`, `Tai nghe`, `Màn hình`, `SSD`).
+   - **Lưới 6 sản phẩm tiêu biểu**: Mỗi danh mục 1 sản phẩm chính hãng với hình ảnh Studio đơn giản, chân thực (*Keychron K8 Pro, Logitech G Pro X Superlight, HyperX Cloud III, ASUS TUF Gaming 27", Laptop ROG Zephyrus G14, SSD Samsung 990 Pro 1TB*).
+   - **Modal Đặt hàng nhanh (`⚡ Mua ngay`)**: Nhấp nút **`⚡ Mua ngay`** ở bất kỳ sản phẩm nào để mở Modal nhập thông tin khách hàng (Họ tên, Số điện thoại, Địa chỉ, Phương thức thanh toán), tự động hiển thị Toast đặt hàng thành công và cập nhật giỏ hàng.
+   - **Chế độ Sáng / Tối (Light & Dark Theme)**: Chuyển đổi giao diện Sáng / Tối linh hoạt với độ tương phản cao.
 
 ---
 
 ## 🛠️ 3. Công nghệ & Thư viện Sử dụng
 
-- **HTML5 Semantic**: Cấu trúc ngữ nghĩa rõ ràng, tối ưu SEO & Accessibility.
-- **Bootstrap 5.3**: Grid System, Utilities, Quick View Modal, Offcanvas Drawer.
-- **Bootstrap Icons**: Bộ icon phẳng đồng bộ cao cấp.
-- **CSS3 Custom (Style System)**: 
-  - CSS Variables chuẩn màu Dark Navy / Cyan / Orange (`#07111F`, `#3B82F6`, `#22D3EE`, `#F97316`).
+- **HTML5 Semantic**: Cấu trúc ngữ nghĩa chuẩn SEO & Accessibility.
+- **Bootstrap 5.3**: Grid System, Utilities, Modal System, Offcanvas Drawer.
+- **Bootstrap Icons**: Bộ icon phẳng đồng bộ.
+- **CSS3 Custom (Design System)**: 
+  - CSS Variables hỗ trợ 2 chế độ Dark / Light Theme.
   - Glassmorphism hiệu ứng mờ kính `backdrop-filter: blur(20px)`.
-  - Bento grid layout, Card tilt, Gradient glow borders.
+  - Tối ưu Responsive vừa vặn khung hình từ Desktop đến Mobile (1400px down to 390px).
 - **JavaScript Pure (ES6+)**:
-  - Quick View Product Modal Controller (tự động trích xuất thông tin sản phẩm và hiển thị popup).
+  - Checkout & Quick View Modal Controller (tự động cập nhật tên, giá, ảnh sản phẩm vào modal).
   - Preloader controller & Sticky Navigation.
-  - Dark / Light Theme Toggle lưu cài đặt vào `localStorage`.
+  - Dark / Light Theme Switcher lưu trạng thái vào `localStorage`.
   - Dynamic Typewriter Effect & Counter Animations.
-  - Interactive Cart Badge counter & Toast Notifications.
-  - Real-time Flash Sale Countdown Timer & Category Filter.
+  - Cart Badge Counter & Toast Notifications.
 - **Google Fonts**: `Manrope` (Headings) & `Inter` (Body).
 
 ---
@@ -62,7 +60,8 @@ Dự án đóng vai trò vừa là trang **Portfolio cá nhân** thể hiện n�
 ```
 tech-identity/
 ├── index.html                  # Trang 1: Portfolio cá nhân
-├── shop.html                   # Trang 2: Cửa hàng TechGear Store (Tích hợp Quick View Modal)
+├── shop.html                   # Trang 2: Cửa hàng TechGear Store (Tích hợp Modal Mua ngay)
+├── product.html                # Trang 3: Bảng xem chi tiết sản phẩm mẫu
 ├── README.md                   # Báo cáo chi tiết đồ án & MSSV
 │
 ├── css/
@@ -71,15 +70,13 @@ tech-identity/
 │   └── responsive.css          # Media queries tối ưu 1400px down to 390px
 │
 ├── js/
-│   └── script.js               # Logic tương tác JavaScript thuần & Quick View Modal Controller
+│   └── script.js               # Logic tương tác JavaScript thuần & Modal Controller
 │
 └── assets/
     └── images/
-        ├── profile/            # Ảnh chân dung thực tế (avatar.jpg / avatar.png)
-        ├── portfolio/          # Mockup giao diện dự án sắc nét (SVG)
-        ├── products/           # Ảnh sản phẩm studio thực tế (PNG)
-        ├── banners/            # Banner Hero & Tech gaming setup
-        └── brands/             # Logo thương hiệu chính hãng
+        ├── profile/            # Ảnh chân dung (avatar.png)
+        ├── portfolio/          # Mockup giao diện minh họa (project-techgear.svg)
+        └── products/           # Ảnh sản phẩm studio chân thực (PNG)
 ```
 
 ---
@@ -101,4 +98,3 @@ tech-identity/
 ---
 
 *© 2026 Trần Vũ Việt Quang — MSSV: 2400002814 — Viện Đào tạo Quốc tế NIIE, Đại học Nguyễn Tất Thành.*
-
