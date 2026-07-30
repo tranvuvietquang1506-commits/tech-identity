@@ -685,67 +685,67 @@
 
   <!-- Checkout Order Info Modal -->
   <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-lg">
-      <div class="modal-content text-bg-dark border-secondary border-opacity-25" style="background-color: var(--surface) !important; border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-lg);">
-        <div class="modal-header border-bottom border-secondary border-opacity-25 p-4">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 620px;">
+      <div class="modal-content border-0">
+        <div class="modal-header p-3 px-4">
           <div class="d-flex align-items-center gap-2">
-            <span class="badge-orange-figma">⚡ Đặt hàng nhanh</span>
-            <h5 class="modal-title fw-bold mb-0 text-title" id="checkoutModalLabel">Thông tin mua hàng</h5>
+            <span class="badge-orange-figma py-1 px-2">⚡ Đặt hàng nhanh</span>
+            <h5 class="modal-title fw-bold mb-0 text-title fs-5" id="checkoutModalLabel">Thông tin mua hàng</h5>
           </div>
           <button type="button" class="btn-close modal-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
-        <div class="modal-body p-4">
+        <div class="modal-body p-3 px-4">
           
           <!-- Product Summary Banner -->
-          <div class="p-3 mb-4 rounded-3 d-flex align-items-center justify-content-between border border-secondary border-opacity-25 bg-black bg-opacity-20">
+          <div class="p-2 px-3 mb-3 rounded-3 d-flex align-items-center justify-content-between border border-secondary border-opacity-25 bg-black bg-opacity-30">
             <div class="d-flex align-items-center gap-3">
-              <img id="checkoutProductImg" src="assets/images/products/keychron-k8.png" alt="Product" class="rounded-2" style="width: 54px; height: 54px; object-fit: contain;">
+              <img id="checkoutProductImg" src="assets/images/products/keychron-k8.png" alt="Product" class="rounded-2" style="width: 44px; height: 44px; object-fit: contain;">
               <div>
-                <h6 id="checkoutProductName" class="fw-bold mb-1 text-title fs-6">Bàn phím cơ Keychron K8 Pro</h6>
-                <span id="checkoutProductPrice" class="text-orange fw-extrabold fs-6">2.390.000đ</span>
+                <h6 id="checkoutProductName" class="fw-bold mb-0 text-title" style="font-size: 0.925rem;">Bàn phím cơ Keychron K8 Pro</h6>
+                <span id="checkoutProductPrice" class="text-orange fw-extrabold" style="font-size: 0.95rem;">2.390.000đ</span>
               </div>
             </div>
-            <div class="text-cyan small fw-bold">✓ Hàng sẵn kho</div>
+            <div class="text-cyan extra-small fw-bold ms-2">✓ Hàng sẵn kho</div>
           </div>
 
           <!-- Customer Info Form -->
           <form id="checkoutForm">
-            <div class="row g-3">
-              <div class="col-md-6">
-                <label for="orderName" class="form-label text-secondary small fw-bold">Họ và tên người nhận <span class="text-danger">*</span></label>
-                <input type="text" id="orderName" class="form-control-custom" placeholder="Nhập họ và tên" required>
+            <div class="row g-2.5">
+              <div class="col-md-6 mb-2">
+                <label for="orderName" class="form-label text-secondary extra-small fw-bold mb-1">Họ và tên người nhận <span class="text-danger">*</span></label>
+                <input type="text" id="orderName" class="form-control-custom py-2 px-3" placeholder="Nhập họ và tên" required style="font-size:0.875rem;">
               </div>
-              <div class="col-md-6">
-                <label for="orderPhone" class="form-label text-secondary small fw-bold">Số điện thoại giao hàng <span class="text-danger">*</span></label>
-                <input type="tel" id="orderPhone" class="form-control-custom" placeholder="Nhập số điện thoại (ví dụ: 0912345678)" required>
+              <div class="col-md-6 mb-2">
+                <label for="orderPhone" class="form-label text-secondary extra-small fw-bold mb-1">Số điện thoại giao hàng <span class="text-danger">*</span></label>
+                <input type="tel" id="orderPhone" class="form-control-custom py-2 px-3" placeholder="Ví dụ: 0912345678" required style="font-size:0.875rem;">
               </div>
-              <div class="col-12">
-                <label for="orderAddress" class="form-label text-secondary small fw-bold">Địa chỉ nhận hàng <span class="text-danger">*</span></label>
-                <input type="text" id="orderAddress" class="form-control-custom" placeholder="Số nhà, tên đường, phường/xã, quận/huyện, tỉnh/thành phố" required>
+              <div class="col-12 mb-2">
+                <label for="orderAddress" class="form-label text-secondary extra-small fw-bold mb-1">Địa chỉ nhận hàng <span class="text-danger">*</span></label>
+                <input type="text" id="orderAddress" class="form-control-custom py-2 px-3" placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/TP" required style="font-size:0.875rem;">
               </div>
-              <div class="col-12">
-                <label class="form-label text-secondary small fw-bold mb-2">Phương thức thanh toán</label>
-                <div class="d-flex flex-wrap gap-3">
-                  <div class="form-check p-3 rounded-3 border border-secondary border-opacity-25 flex-grow-1" style="background: rgba(255,255,255,0.02);">
+              <div class="col-12 mb-2">
+                <label class="form-label text-secondary extra-small fw-bold mb-1">Phương thức thanh toán</label>
+                <div class="d-flex flex-row gap-2">
+                  <div class="form-check p-2 px-3 rounded-3 border border-secondary border-opacity-25 flex-grow-1 mb-0" style="background: rgba(255,255,255,0.03);">
                     <input class="form-check-input ms-0 me-2" type="radio" name="paymentMethod" id="payCOD" value="COD" checked>
-                    <label class="form-check-label text-title fw-bold small" for="payCOD">
-                      💵 Thanh toán khi nhận hàng (COD)
+                    <label class="form-check-label text-title fw-bold extra-small cursor-pointer" for="payCOD" style="font-size:0.825rem;">
+                      💵 Khi nhận hàng (COD)
                     </label>
                   </div>
-                  <div class="form-check p-3 rounded-3 border border-secondary border-opacity-25 flex-grow-1" style="background: rgba(255,255,255,0.02);">
+                  <div class="form-check p-2 px-3 rounded-3 border border-secondary border-opacity-25 flex-grow-1 mb-0" style="background: rgba(255,255,255,0.03);">
                     <input class="form-check-input ms-0 me-2" type="radio" name="paymentMethod" id="payBank" value="Bank">
-                    <label class="form-check-label text-title fw-bold small" for="payBank">
-                      🏦 Chuyển khoản ngân hàng (QR Code)
+                    <label class="form-check-label text-title fw-bold extra-small cursor-pointer" for="payBank" style="font-size:0.825rem;">
+                      🏦 Chuyển khoản (QR Code)
                     </label>
                   </div>
                 </div>
               </div>
-              <div class="col-12">
-                <label for="orderNote" class="form-label text-secondary small fw-bold">Ghi chú đơn hàng (Tùy chọn)</label>
-                <textarea id="orderNote" rows="2" class="form-control-custom" placeholder="Ghi chú về thời gian giao hàng, yêu cầu đặc biệt..."></textarea>
+              <div class="col-12 mb-2">
+                <label for="orderNote" class="form-label text-secondary extra-small fw-bold mb-1">Ghi chú (Tùy chọn)</label>
+                <input type="text" id="orderNote" class="form-control-custom py-2 px-3" placeholder="Ghi chú về thời gian giao hàng..." style="font-size:0.85rem;">
               </div>
-              <div class="col-12 mt-4">
-                <button type="submit" class="btn-orange-figma w-100 py-3 fs-6 justify-content-center">
+              <div class="col-12 mt-3">
+                <button type="submit" class="btn-orange-figma w-100 py-2.5 fs-6 justify-content-center">
                   🚀 Xác nhận đặt hàng
                 </button>
               </div>

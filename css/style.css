@@ -1256,3 +1256,69 @@ body.light-theme .modal-close-btn {
 body.light-theme .modal-close-btn:hover {
   opacity: 1 !important;
 }
+
+/* --------------------------------------------------------------------------
+   CHECKOUT MODAL HIGH CONTRAST & RESPONSIVE COMPACT STYLES
+   -------------------------------------------------------------------------- */
+#checkoutModal .modal-content {
+  background-color: #111827 !important;
+  border: 1px solid rgba(59, 130, 246, 0.35) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.85), 0 0 30px rgba(59, 130, 246, 0.2) !important;
+}
+
+#checkoutModal .modal-header {
+  background-color: #1E293B !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+#checkoutModal .modal-body {
+  max-height: calc(90vh - 65px) !important;
+  overflow-y: auto !important;
+}
+
+#checkoutModal .form-control-custom {
+  background-color: #1E293B !important;
+  border: 1px solid #334155 !important;
+  color: #F8FAFC !important;
+  border-radius: 10px !important;
+}
+
+#checkoutModal .form-control-custom:focus {
+  border-color: #3B82F6 !important;
+  background-color: #0F172A !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25) !important;
+}
+
+body.light-theme #checkoutModal .modal-content {
+  background-color: #FFFFFF !important;
+  border: 1px solid rgba(0, 0, 0, 0.15) !important;
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.25) !important;
+  color: #0F172A !important;
+}
+
+body.light-theme #checkoutModal .modal-header {
+  background-color: #F1F5F9 !important;
+  border-bottom: 1px solid #E2E8F0 !important;
+}
+
+body.light-theme #checkoutModal .modal-title,
+body.light-theme #checkoutModal #checkoutProductName {
+  color: #0F172A !important;
+}
+
+body.light-theme #checkoutModal .form-control-custom {
+  background-color: #F8FAFC !important;
+  border: 1px solid #CBD5E1 !important;
+  color: #0F172A !important;
+}
+
+body.light-theme #checkoutModal .form-control-custom:focus {
+  background-color: #FFFFFF !important;
+  border-color: #2563EB !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2) !important;
+}
+
+body.light-theme #checkoutModal .form-check-label {
+  color: #1E293B !important;
+}
