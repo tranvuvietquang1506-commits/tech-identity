@@ -6,23 +6,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* --------------------------------------------------------------------------
-     1. PRELOADER CONTROLLER
-     -------------------------------------------------------------------------- */
-  const preloader = document.getElementById('preloader');
-  const loaderProgress = document.querySelector('.loader-progress');
-  
-  if (preloader && loaderProgress) {
-    setTimeout(() => {
-      loaderProgress.style.width = '100%';
-    }, 100);
 
-    setTimeout(() => {
-      preloader.style.opacity = '0';
-      preloader.style.visibility = 'hidden';
-      setTimeout(() => { preloader.style.display = 'none'; }, 500);
-    }, 800);
-  }
 
   /* --------------------------------------------------------------------------
      2. STICKY HEADER & SCROLL BEHAVIOR
@@ -105,54 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
     type();
   }
 
-  /* --------------------------------------------------------------------------
-     5. SKILL PROGRESS BAR ANIMATION ON SCROLL
-     -------------------------------------------------------------------------- */
-  const skillBars = document.querySelectorAll('.progress-bar-custom');
-  if (skillBars.length > 0) {
-    const skillObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const targetWidth = entry.target.getAttribute('data-width');
-          entry.target.style.width = targetWidth + '%';
-          skillObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.3 });
 
-    skillBars.forEach(bar => skillObserver.observe(bar));
-  }
-
-  /* --------------------------------------------------------------------------
-     6. HERO STAT COUNTER ANIMATION
-     -------------------------------------------------------------------------- */
-  const statNumbers = document.querySelectorAll('.counter-anim');
-  if (statNumbers.length > 0) {
-    const statObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const targetVal = parseInt(entry.target.getAttribute('data-count'), 10);
-          const suffix = entry.target.getAttribute('data-suffix') || '';
-          let count = 0;
-          const step = Math.ceil(targetVal / 40);
-
-          const timer = setInterval(() => {
-            count += step;
-            if (count >= targetVal) {
-              entry.target.textContent = (targetVal < 10 ? '0' + targetVal : targetVal) + suffix;
-              clearInterval(timer);
-            } else {
-              entry.target.textContent = (count < 10 ? '0' + count : count) + suffix;
-            }
-          }, 35);
-
-          statObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.5 });
-
-    statNumbers.forEach(num => statObserver.observe(num));
-  }
 
   /* --------------------------------------------------------------------------
      7. TOAST NOTIFICATION SYSTEM
