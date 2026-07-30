@@ -748,8 +748,12 @@ body.light-theme .brands-bar-figma {
 .hero-section {
   position: relative;
   padding-top: 7.5rem;
-  padding-bottom: 5rem;
+  padding-bottom: 4.5rem;
   background: var(--bg-primary);
+}
+
+body.light-theme .section-divider {
+  background: linear-gradient(90deg, transparent 0%, rgba(2, 132, 199, 0.25) 50%, transparent 100%) !important;
 }
 
 .hero-avatar-wrapper {
