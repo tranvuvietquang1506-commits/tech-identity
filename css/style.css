@@ -130,7 +130,7 @@ body.light-theme .text-orange { color: #EA580C !important; }
   padding: 0 1.5rem;
 }
 
-.section-padding { padding: 3rem 0; }
+.section-padding { padding: 2rem 0 !important; }
 
 .section-header {
   text-align: center;
