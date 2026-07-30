@@ -130,12 +130,12 @@ body.light-theme .text-orange { color: #EA580C !important; }
   padding: 0 1.5rem;
 }
 
-.section-padding { padding: 5.5rem 0; }
+.section-padding { padding: 3rem 0; }
 
 .section-header {
   text-align: center;
   max-width: 650px;
-  margin: 0 auto 3.5rem auto;
+  margin: 0 auto 2.25rem auto;
 }
 
 .section-header .subtitle {
@@ -747,8 +747,8 @@ body.light-theme .brands-bar-figma {
    -------------------------------------------------------------------------- */
 .hero-section {
   position: relative;
-  padding-top: 7.5rem;
-  padding-bottom: 4.5rem;
+  padding-top: 5.5rem;
+  padding-bottom: 2.5rem;
   background: var(--bg-primary);
 }
 
