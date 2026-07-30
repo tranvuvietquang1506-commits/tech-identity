@@ -344,11 +344,67 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* --------------------------------------------------------------------------
-     QUICK VIEW PRODUCT MODAL CONTROLLER
+     QUICK VIEW & CHECKOUT ORDER MODAL CONTROLLERS
      -------------------------------------------------------------------------- */
   const productModalEl = document.getElementById('productModal');
   const productModal = productModalEl ? new bootstrap.Modal(productModalEl) : null;
 
+  const checkoutModalEl = document.getElementById('checkoutModal');
+  const checkoutModal = checkoutModalEl ? new bootstrap.Modal(checkoutModalEl) : null;
+
+  function openCheckoutModal(name, price, img) {
+    if (checkoutModal) {
+      document.getElementById('checkoutProductName').innerText = name || 'Thiết bị công nghệ';
+      document.getElementById('checkoutProductPrice').innerText = price || '2.390.000đ';
+      if (img) document.getElementById('checkoutProductImg').src = img;
+      
+      if (productModal) productModal.hide();
+      checkoutModal.show();
+    }
+  }
+
+  // Handle "⚡ Mua ngay" buttons on product cards
+  document.querySelectorAll('.btn-buy-now').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const pName = btn.getAttribute('data-product-name') || 'Sản phẩm';
+      const pPrice = btn.getAttribute('data-product-price') || '2.390.000đ';
+      const pImg = btn.getAttribute('data-product-img') || '';
+      openCheckoutModal(pName, pPrice, pImg);
+    });
+  });
+
+  // Handle "⚡ Mua ngay" inside Quick View modal
+  const modalBuyNowBtn = document.getElementById('modalBuyNowBtn');
+  if (modalBuyNowBtn) {
+    modalBuyNowBtn.addEventListener('click', () => {
+      const name = document.getElementById('modalProductName').innerText;
+      const price = document.getElementById('modalPriceCurrent').innerText;
+      const img = document.getElementById('modalProductImg').src;
+      openCheckoutModal(name, price, img);
+    });
+  }
+
+  // Handle Checkout Form Submission
+  const checkoutForm = document.getElementById('checkoutForm');
+  if (checkoutForm) {
+    checkoutForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('orderName').value;
+      const pName = document.getElementById('checkoutProductName').innerText;
+
+      cartCount++;
+      localStorage.setItem('tech_identity_cart_count', cartCount);
+      updateCartBadge();
+
+      showToast('Đặt hàng thành công!', `Cảm ơn ${name}! Đơn hàng "${pName}" đã được ghi nhận.`, 'bi-check-circle-fill');
+      
+      if (checkoutModal) checkoutModal.hide();
+      checkoutForm.reset();
+    });
+  }
+
+  // Detail button handler (Quick View)
   document.querySelectorAll('a[href="product.html"], .btn-quick-view').forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
@@ -376,14 +432,4 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
-
-  const modalAddToCartBtn = document.getElementById('modalAddToCartBtn');
-  if (modalAddToCartBtn && productModal) {
-    modalAddToCartBtn.addEventListener('click', () => {
-      const name = document.getElementById('modalProductName').innerText;
-      const qty = document.getElementById('modalQty').value;
-      showToast('Giỏ hàng', `Đã thêm ${qty}x ${name} vào giỏ hàng!`, 'bi-bag-check-fill');
-      productModal.hide();
-    });
-  }
 });
