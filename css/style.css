@@ -9,27 +9,27 @@
    1. COLOR PALETTE & DESIGN TOKENS
    -------------------------------------------------------------------------- */
 :root {
-  /* Default Figma Dark Theme Colors */
-  --bg-primary: #07111F;
-  --bg-secondary: #0D1B2A;
-  --surface: #122235;
-  --surface-light: #172A40;
+  /* Default Clean White Theme Colors */
+  --bg-primary: #F8FAFC;
+  --bg-secondary: #F1F5F9;
+  --surface: #FFFFFF;
+  --surface-light: #F8FAFC;
   
-  --primary: #3B82F6;
-  --cyan: #22D3EE;
-  --orange: #F97316;
+  --primary: #0284C7;
+  --cyan: #0284C7;
+  --orange: #EA580C;
   --orange-light: #FB923C;
-  --success: #22C55E;
+  --success: #16A34A;
   
-  --text-primary: #F8FAFC;
-  --text-secondary: #94A3B8;
-  --border: rgba(148, 163, 184, 0.18);
-  --border-active: rgba(59, 130, 246, 0.45);
-  --glass: rgba(18, 34, 53, 0.85);
-  --glass-header: rgba(7, 17, 31, 0.92);
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --border: rgba(15, 23, 42, 0.12);
+  --border-active: rgba(2, 132, 199, 0.45);
+  --glass: rgba(255, 255, 255, 0.95);
+  --glass-header: rgba(255, 255, 255, 0.95);
   
-  --gradient-primary: linear-gradient(135deg, #3B82F6 0%, #22D3EE 100%);
-  --gradient-orange: linear-gradient(135deg, #F97316 0%, #FB923C 100%);
+  --gradient-primary: linear-gradient(135deg, #0284C7 0%, #38BDF8 100%);
+  --gradient-orange: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
 
   /* System Metrics */
   --card-radius: 20px;
@@ -42,26 +42,7 @@
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   
   --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.15);
-  --shadow-md: 0 16px 32px rgba(0, 0, 0, 0.35);
-  --shadow-lg: 0 24px 48px rgba(0, 0, 0, 0.45);
-}
-
-/* Light Theme Variables Switcher */
-body.light-theme {
-  --bg-primary: #F8FAFC;
-  --bg-secondary: #F1F5F9;
-  --surface: #FFFFFF;
-  --surface-light: #F8FAFC;
-  
-  --text-primary: #0F172A;
-  --text-secondary: #475569;
-  --border: rgba(15, 23, 42, 0.12);
-  --border-active: rgba(59, 130, 246, 0.50);
-  --glass: rgba(255, 255, 255, 0.92);
-  --glass-header: rgba(255, 255, 255, 0.92);
-  
-  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
   --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
   --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.12);
 }

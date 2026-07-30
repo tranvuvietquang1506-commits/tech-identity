@@ -57,36 +57,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* --------------------------------------------------------------------------
-     3. THEME TOGGLE (DEFAULT DARK THEME MATCHING FIGMA)
+     3. DEFAULT LIGHT THEME ENFORCEMENT
      -------------------------------------------------------------------------- */
-  const themeToggleBtn = document.getElementById('themeToggleBtn');
-  const savedTheme = localStorage.getItem('tech_identity_theme');
-
-  // If light theme is saved in localStorage, apply light-theme; otherwise default is dark!
-  if (savedTheme === 'light') {
-    document.body.classList.add('light-theme');
-    updateThemeIcon(true);
-  } else {
-    document.body.classList.remove('light-theme');
-    updateThemeIcon(false);
-  }
-
-  if (themeToggleBtn) {
-    themeToggleBtn.addEventListener('click', () => {
-      const isLight = document.body.classList.toggle('light-theme');
-      localStorage.setItem('tech_identity_theme', isLight ? 'light' : 'dark');
-      updateThemeIcon(isLight);
-      showToast('Giao diện', `Đã chuyển sang chế độ ${isLight ? 'Sáng' : 'Tối (Figma)'}`, 'bi-sun-fill');
-    });
-  }
-
-  function updateThemeIcon(isLight) {
-    if (!themeToggleBtn) return;
-    const icon = themeToggleBtn.querySelector('i');
-    if (icon) {
-      icon.className = isLight ? 'bi bi-moon-stars-fill' : 'bi bi-sun-fill';
-    }
-  }
+  document.body.classList.add('light-theme');
 
   /* --------------------------------------------------------------------------
      4. TYPEWRITER EFFECT (HERO SECTION)
