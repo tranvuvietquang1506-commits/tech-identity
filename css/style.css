@@ -1322,3 +1322,62 @@ body.light-theme #checkoutModal .form-control-custom:focus {
 body.light-theme #checkoutModal .form-check-label {
   color: #1E293B !important;
 }
+
+/* Checkout Modal Product Summary Banner High Contrast */
+.checkout-product-summary {
+  background-color: #1E293B !important;
+  border: 1px solid #334155 !important;
+}
+
+#checkoutProductName {
+  color: #F8FAFC !important;
+}
+
+body.light-theme .checkout-product-summary {
+  background-color: #F1F5F9 !important;
+  border: 1px solid #E2E8F0 !important;
+}
+
+body.light-theme #checkoutProductName {
+  color: #0F172A !important;
+}
+
+body.light-theme #checkoutProductPrice {
+  color: #EA580C !important;
+}
+
+/* Light Theme Shop Hero Banner Card Contrast Overrides */
+body.light-theme .shop-hero-figma .card-glass {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F1F5F9 100%) !important;
+  border: 1px solid #E2E8F0 !important;
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08) !important;
+  color: #0F172A !important;
+}
+
+body.light-theme .shop-hero-figma h1 {
+  color: #0F172A !important;
+}
+
+body.light-theme .shop-hero-figma h1 .text-cyan {
+  color: #0284C7 !important;
+}
+
+body.light-theme .shop-hero-figma p {
+  color: #475569 !important;
+}
+
+body.light-theme .shop-hero-figma .btn-secondary-figma {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+  border: 1px solid #CBD5E1 !important;
+}
+
+body.light-theme .shop-hero-figma .btn-secondary-figma:hover {
+  background-color: #F8FAFC !important;
+}
+
+body.light-theme .shop-hero-figma .badge-blue-figma {
+  background-color: rgba(2, 132, 199, 0.1) !important;
+  color: #0284C7 !important;
+  border: 1px solid rgba(2, 132, 199, 0.3) !important;
+}
